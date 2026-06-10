@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I’m Azzeddine Rimy
 
-<!--
-**azzeddinerimy-byte/azzeddinerimy-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on digital solutions, data analysis, web development and practical project support.
 
-Here are some ideas to get you started:
+My focus is building useful, clear and result-oriented solutions that help people and businesses organize information, improve decisions and execute projects more effectively.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main Areas
+
+- Business Intelligence
+- Data Analysis
+- Web Development
+- Digital Solutions
+- Project Support
+- Morocco Local Support
+
+## Current Project
+
+I am developing Morocco Local Support, a service designed to help foreign clients, businesses, buyers and travelers access reliable local information and practical support in Morocco.
+
+The project focuses on:
+
+- Field verification in Morocco
+- Supplier search
+- Market research
+- Business visit support
+- Local coordination
+- Structured reporting
+- Ethical and legal local assistance
+
+## Links
+
+- Morocco Local Support: https://moroccolocal.support
+- GitHub Organization: https://github.com/MoroccoLocalSupport
+- LinkedIn: add your LinkedIn link here
